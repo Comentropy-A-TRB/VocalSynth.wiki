@@ -3,6 +3,8 @@
 This part is about basic knowledge of vocal synthesizing. I will mainly write it by Chinese, while give English translation below each paragraph using foldable code blocks. Like this:
 
 <details>
-<summary>en<\summary>
+<summary>en</summary>
+
 This is an example.
-<\details>
+
+</details>
