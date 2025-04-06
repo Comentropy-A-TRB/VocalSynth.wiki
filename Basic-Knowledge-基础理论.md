@@ -15,6 +15,15 @@ This is an example.
 
 （学术上可能并不这么叫），但我把带有声带振动称作“类元音”的发声。以下我们介绍“类元音”的发声：
 
+<details>
+<summary>English Version</summary>
+
+First of all, there are ways in which people make sounds, and we are not talking about specialised languages, such as those communicated through coughing, which are usually divided into two categories - sounds with vocal fold vibrations, and sounds without vocal fold vibrations (academics may not call them that, but I call them ‘vowel-like’ sounds).
+
+(Academics may not call them that), but I call vocalisations with vocal fold vibrations ‘vowel-like’ vocalisations. Below is a description of ‘vowel-like’ sounds:
+
+</details>
+
 ### （类）元音 Vowel
 
 物体振动的时候，还会在它的整分数分之一的长度处振动，这就是泛音。我们称发声体整体振动产生的音叫“基音”，其对应的频率就是“基频”，简记为 $`f_0`$。泛音的频率是 $`f_0`$ 的整数倍，第 $`x`$ 泛音的频率正是 $`xf_0`$。
@@ -25,4 +34,18 @@ This is an example.
 
 关于一些基础知识，这里也需要做出一些说明：我们通常在说声音的大小的时候，如果是相对的，我们通常称响度，因为这更主观，而不是音量。音量是个衡量很麻烦的东西，后面的“实现 Implement”章节里面会特殊讲到。
 
+类元音的相关知识其实就讲完了，因为这里只是一些基础的知识，关于一些特殊的发声方式可能后面会讲到，比如一些摇滚的唱腔，不过这些就已经足够分析绝大多数的包含声带振动的发声模式了。
+
+<details>
+<summary>English Version(by DeepL)</summary>
+
+When an object vibrates, it also vibrates over an integral fraction of its length, which is called an overtone. The sound produced by the vibration of the whole body is called the ‘fundamental’, and its corresponding frequency is the ‘fundamental frequency’, abbreviated as $`f_0`$. The frequency of an overtone is an integer multiple of $`f_0`$, and the frequency of the $`x`$th overtone is $`xf_0`$.
+
+The vocal action affects the shape and structure of the vocal area or the surroundings, especially the cavity, which strengthens or weakens (overtones) in certain frequency bands (from the FFT point of view, overtones may in fact interfere with each other to produce tones at other frequencies, though the effect is not so great, but rigorously speaking, it is not only the overtones that are strengthened or weakened), and this produces a number of auditory distinctions, which are known as This gives rise to some audible distinctions, which are called ‘resonance peaks’. In phonetics, only the first few (three or four) resonance peaks are usually studied, because the higher ones may not be obvious. We remember the frequency points of the resonance peaks as $`f_1,f_2,\dots,`$, and their frequency response doesn't seem to be written in any particular way; it's usually its frequency response curve we're concerned with, not just the individual frequency points. Here's a schematic.
+
+A few notes about some basics that need to be made here as well: when we usually talk about the size of a sound, if it's relative, we usually call it loudness, because that's more subjective than volume. Volume is a tricky thing to measure, and will be discussed in the Implement section later.
+
+That's all there is to know about vowel-like sounds, because this is just the basics, and there are some specific vocal patterns that will probably be covered later, such as some rock vocals, but this is enough to analyse most of the vocal patterns that involve vocal fold vibrations.
+
+</details>
 
