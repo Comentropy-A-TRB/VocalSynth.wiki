@@ -11,14 +11,14 @@ This is an example.
 
 ## 发声的方式
 
-首先，人发声是有一些方式的，我们不讨论特殊的一些语言，比如通过咳嗽交流的，我们通常把这些东西分为两类——带有声带振动的发声、和不带有声带振动的发声。
+首先，人发声是有一些方式的，我们不讨论特殊的一些语言，比如通过咳嗽交流的。我们通常把这些发声模式分为两类——带有声带振动的发声、和不带有声带振动的发声。
 
 （学术上可能并不这么叫），但我把带有声带振动称作“类元音”的发声。以下我们介绍“类元音”的发声：
 
 <details>
-<summary>English Version</summary>
+<summary>English Version(By DeepL)</summary>
 
-First of all, there are ways in which people make sounds, and we are not talking about specialised languages, such as those communicated through coughing, which are usually divided into two categories - sounds with vocal fold vibrations, and sounds without vocal fold vibrations (academics may not call them that, but I call them ‘vowel-like’ sounds).
+Firstly, there are some ways in which people vocalise, and we won't discuss the particular ones, such as communication through coughing. We usually divide these vocal modes into two categories - vocalisations with vocal fold vibrations, and vocalisations without vocal fold vibrations.
 
 (Academics may not call them that), but I call vocalisations with vocal fold vibrations ‘vowel-like’ vocalisations. Below is a description of ‘vowel-like’ sounds:
 
